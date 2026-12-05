@@ -38,22 +38,22 @@ Total: **12,932** lines of code across **38** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,540 · **Forks**: 115 · **Open issues**: 59 · **Contributors**: 20
+- **Stars**: 4,542 · **Forks**: 116 · **Open issues**: 59 · **Contributors**: 20
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 49 · **Open PRs**: 12 · **Closed issues**: 33 · **Open issues**: 26 · **Commits**: 279
+- **Releases**: 7 · **Merged PRs**: 49 · **Open PRs**: 14 · **Closed issues**: 33 · **Open issues**: 26 · **Commits**: 279
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-05 | 0 | 1 | 1 | 0 | 0 | 1 |
-| last180d | 2026-06-07 | 0 | 3 | 3 | 2 | 0 | 3 |
-| 360d | 2025-12-09 | 2 | 4 | 4 | 3 | 4 | 10 |
-| last720d | 2024-12-14 | 3 | 10 | 8 | 8 | 7 | 21 |
+| 30d | 2026-11-05 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 0 | 0 | 2 | 0 | 0 | 0 |
+| 90d | 2026-09-06 | 0 | 1 | 3 | 0 | 0 | 1 |
+| last180d | 2026-06-08 | 0 | 3 | 5 | 2 | 0 | 3 |
+| 360d | 2025-12-10 | 2 | 4 | 6 | 3 | 4 | 10 |
+| last720d | 2024-12-15 | 3 | 10 | 10 | 8 | 7 | 21 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for binsider lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:33:09Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:19:25Z._

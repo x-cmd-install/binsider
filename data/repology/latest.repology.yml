@@ -1,15 +1,3 @@
-- repo: parabola
-  subrepo: extra
-  srcname: binsider
-  binname: binsider
-  visiblename: binsider
-  version: 0.3.2
-  origversion: 0.3.2-2
-  status: newest
-  summary: A TUI for analyzing binaries like a boss
-  licenses:
-    - MIT
-    - Apache-2.0
 - repo: alt_p11
   srcname: binsider
   binnames:
@@ -205,6 +193,15 @@
   licenses:
     - Apache-2.0
     - MIT
+- repo: nix_stable_26_11
+  srcname: binsider
+  visiblename: binsider
+  version: 0.3.2
+  origversion: null
+  status: newest
+  summary: Analyzer of executables using a terminal user interface
+  maintainers:
+    - nixpkgs@sam.rfc1149.net
 - repo: nix_unstable
   srcname: binsider
   visiblename: binsider
@@ -252,12 +249,12 @@
   binnames:
     - binsider
   visiblename: binsider
-  version: 0.2.1
-  origversion: 0.2.1-1
-  status: outdated
+  version: 0.3.2
+  origversion: 0.3.2-1
+  status: newest
   summary: Analyze ELF binaries
   maintainers:
-    - angrypenguinpoland@gmail.com
+    - bero@lindev.ch
   licenses:
     - Apache-2.0 OR MIT
   categories:
@@ -271,7 +268,7 @@
     - binsider-debugsource
   visiblename: binsider
   version: 0.3.2
-  origversion: 0.3.2-1.6
+  origversion: 0.3.2-1.7
   status: newest
   summary: Analyze ELF binaries
   licenses:

@@ -38,7 +38,7 @@ Total: **12,932** lines of code across **38** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,551 · **Forks**: 121 · **Open issues**: 59 · **Contributors**: 20
+- **Stars**: 4,552 · **Forks**: 120 · **Open issues**: 59 · **Contributors**: 20
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **12,932** lines of code across **38** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 90d | 2026-09-24 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last180d | 2026-06-26 | 0 | 3 | 5 | 2 | 0 | 3 |
-| 360d | 2025-12-28 | 2 | 4 | 6 | 3 | 4 | 10 |
-| last720d | 2025-01-02 | 3 | 9 | 10 | 6 | 7 | 20 |
+| 30d | 2026-11-24 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-25 | 0 | 0 | 2 | 0 | 0 | 0 |
+| 90d | 2026-09-25 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last180d | 2026-06-27 | 0 | 3 | 5 | 2 | 0 | 3 |
+| 360d | 2025-12-29 | 2 | 4 | 6 | 3 | 4 | 10 |
+| last720d | 2025-01-03 | 3 | 9 | 10 | 6 | 7 | 20 |
 
 ## Release assets
 
@@ -101,17 +101,6 @@ Total: **12,932** lines of code across **38** files in the top 5 languages.
 | [binsider-0.3.2-x86_64-unknown-linux-musl.tar.gz.sig](https://github.com/orhun/binsider/releases/download/v0.3.2/binsider-0.3.2-x86_64-unknown-linux-musl.tar.gz.sig) | 566 B | `native/linux/x64/musl` |
 | [orhun-binsider.spdx.json](https://github.com/orhun/binsider/releases/download/v0.3.2/orhun-binsider.spdx.json) | 2.7 MiB | `other` |
 
-## Distribution status
-
-Reported by **36** distros on [repology.org](https://repology.org/project/binsider). **20** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.3.2` | ✅ latest |
-| Homebrew | `0.3.2` | ✅ latest |
-| Nix unstable | `0.3.2` | ✅ latest |
-| openSUSE Tumbleweed | `0.3.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for binsider lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `binsider` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -121,4 +110,4 @@ Install metadata for binsider lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:10:29Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:09:10Z._

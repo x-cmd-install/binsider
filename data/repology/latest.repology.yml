@@ -1,3 +1,27 @@
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: binsider
+  binname: binsider
+  visiblename: binsider
+  version: 0.3.2
+  origversion: 0.3.2-2
+  status: newest
+  summary: A TUI for analyzing binaries like a boss
+  licenses:
+    - MIT
+    - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: binsider
+  binname: binsider
+  visiblename: binsider
+  version: 0.3.2
+  origversion: 0.3.2-2
+  status: newest
+  summary: A TUI for analyzing binaries like a boss
+  licenses:
+    - MIT
+    - Apache-2.0
 - repo: alt_p11
   srcname: binsider
   binnames:
@@ -110,30 +134,6 @@
   status: rolling
   summary: Analyzes ELF binaries
 - repo: manjaro_stable
-  subrepo: extra
-  srcname: binsider
-  binname: binsider
-  visiblename: binsider
-  version: 0.3.2
-  origversion: 0.3.2-2
-  status: newest
-  summary: A TUI for analyzing binaries like a boss
-  licenses:
-    - MIT
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: binsider
-  binname: binsider
-  visiblename: binsider
-  version: 0.3.2
-  origversion: 0.3.2-2
-  status: newest
-  summary: A TUI for analyzing binaries like a boss
-  licenses:
-    - MIT
-    - Apache-2.0
-- repo: manjaro_unstable
   subrepo: extra
   srcname: binsider
   binname: binsider
@@ -452,3 +452,16 @@
     - Apache-2.0 OR MIT
   categories:
     - Development/Debug
+- repo: vaur
+  srcname: binsider-git
+  binname: binsider-git
+  visiblename: binsider-git
+  version: r259.b3c5487
+  origversion: r259.b3c5487-1
+  status: rolling
+  summary: Analyze ELF binaries like a boss. Git master version.
+  maintainers:
+    - orhun@aur
+  licenses:
+    - Apache-2.0
+    - MIT
